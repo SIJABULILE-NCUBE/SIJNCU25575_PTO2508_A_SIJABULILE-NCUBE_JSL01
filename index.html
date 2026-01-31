@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kanban Board</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app">
+
+    <!-- Sidebar (1) -->
+    <aside class="sidebar">
+      <div class="logo">
+        <div class="kanban-icon">
+          <span class="bar bar1"></span>
+          <span class="bar bar2"></span>
+          <span class="bar bar3"></span>
+        </div>
+        <h2 class="logo-text">kanban</h2>
+      </div>
+
+      <p class="boards">ALL BOARDS (1)</p>
+
+      <button class="board active">Launch Career</button>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main">
+      <header class="header">
+        <h1>Launch Career</h1>
+      </header>
+
+      <section class="board-area">
+        <!-- TODO (4)-->
+        <div class="column">
+          <h3><span class="dot todo"></span> TODO (4)</h3>
+          <div class="card">Launch Epic Career 🚀</div>
+          <div class="card">Conquer React ⚛️</div>
+          <div class="card">Understand Databases 🧠</div>
+          <div class="card">Crush Frameworks 📗</div>
+        </div>
+
+        <!-- DOING  (3)-->
+        <div class="column">
+          <h3><span class="dot doing"></span> DOING (3)</h3>
+          <div class="card">Master JavaScript 💛</div>
+          <div class="card">Never Give Up 🏆</div>
+        </div>
+
+        <!-- DONE  (3)-->
+        <div class="column">
+          <h3><span class="dot done"></span> DONE (3)</h3>
+          <div class="card">Explore ES6 Features 🚀</div>
+          <div class="card">Have fun 🎉</div>
+        </div>
+      </section>
+    </main>
+
+  </div>
+</body>
+</html>

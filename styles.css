@@ -1,0 +1,237 @@
+* {
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+background: #f4f7fb;
+}
+
+/* App Layout */
+.app {
+display: flex;
+min-height: 100vh;
+}
+
+/* =========================
+SIDEBAR
+========================= */
+.sidebar {
+width: 260px;
+background: #ffffff;
+padding: 20px;
+border-right: 1px solid #eee;
+}
+
+/* Logo */
+.logo {
+display: flex;
+align-items: center;
+gap: 12px;
+margin-bottom: 30px;
+}
+
+.kanban-icon {
+display: flex;
+gap: 6px;
+}
+
+.kanban-icon .bar {
+width: 8px;
+height: 28px;
+border-radius: 4px;
+}
+
+.bar1 {
+background: #6b6bcf;
+}
+
+.bar2 {
+background: #8a8add;
+}
+
+.bar3 {
+background: #b8b8f0;
+}
+
+.logo-text {
+font-size: 28px;
+font-weight: 700;
+color: #0f1225;
+}
+
+.boards {
+font-size: 12px;
+color: #aaa;
+margin-bottom: 15px;
+}
+
+.board {
+width: 100%;
+padding: 12px;
+border-radius: 25px;
+border: none;
+background: #f1f1ff;
+color: #555;
+cursor: pointer;
+transition: all 0.25s ease;
+}
+
+.board.active {
+background: #6b6bcf;
+color: white;
+}
+
+/* =========================
+MAIN
+========================= */
+.main {
+flex: 1;
+display: flex;
+flex-direction: column;
+width: 100%;
+}
+
+/* Header */
+.header {
+background: white;
+padding: 20px 30px;
+border-bottom: 1px solid #e6e9f0;
+}
+
+.header h1 {
+font-size: 22px;
+}
+
+/* =========================
+BOARD AREA
+========================= */
+.board-area {
+display: flex;
+gap: 25px;
+padding: 30px;
+overflow-x: auto;
+-webkit-overflow-scrolling: touch;
+scroll-snap-type: x mandatory;
+}
+
+/* Columns */
+.column {
+min-width: 260px;
+scroll-snap-align: start;
+}
+
+.column h3 {
+font-size: 12px;
+color: #777;
+margin-bottom: 15px;
+display: flex;
+align-items: center;
+gap: 8px;
+}
+
+/* Status Dots */
+.dot {
+width: 8px;
+height: 8px;
+border-radius: 50%;
+}
+
+.todo {
+background: #3bbdfb;
+}
+
+.doing {
+background: #6b6bcf;
+}
+
+.done {
+background: #37d39a;
+}
+
+/* Cards */
+.card {
+background: #ffffff;
+padding: 15px;
+border-radius: 8px;
+margin-bottom: 12px;
+box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+font-size: 14px;
+transition: all 0.25s ease;
+cursor: pointer;
+}
+
+/* =========================
+HOVER EFFECTS
+========================= */
+.logo:hover .bar1 {
+background: #5a5ad6;
+}
+.logo:hover .bar2 {
+background: #7a7ae6;
+}
+.logo:hover .bar3 {
+background: #a6a6f5;
+}
+
+.logo:hover .logo-text {
+color: #6b6bcf;
+}
+
+.board:hover {
+background: #e4e7ff;
+transform: translateX(4px);
+}
+
+.board.active:hover {
+background: #5f5fcb;
+}
+
+.card:hover {
+transform: translateY(-4px);
+box-shadow: 0 10px 20px rgba(0, 0, 0, 0.08);
+}
+
+.column h3:hover {
+color: #6b6bcf;
+}
+
+/* =========================
+RESPONSIVE
+========================= */
+@media (max-width: 768px) {
+.sidebar {
+display: none;
+}
+
+.main {
+width: 100%;
+}
+
+.header {
+padding: 15px;
+}
+
+.board-area {
+padding: 15px;
+gap: 15px;
+}
+
+.column {
+min-width: 220px;
+}
+}
+
+/* Stack columns on very small screens */
+@media (max-width: 480px) {
+.board-area {
+flex-direction: column;
+overflow-x: hidden;
+}
+
+.column {
+min-width: 100%;
+}
+}
